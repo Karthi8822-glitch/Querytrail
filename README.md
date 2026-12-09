@@ -2,7 +2,7 @@
 
 QueryTrail is a local learning workspace for taking a CSV from raw rows to business insights. You can inspect each stage, write real SQL against your results, and see how an import changes the charts. The database lives on your computer. No API keys or subscriptions are needed.
 
-## First launch on a MacBook Air M4
+## First launch on PC
 
 1. Unzip the project. In Terminal, type `cd ` with a trailing space, drag the extracted **nexus** folder into Terminal, and press Return. Run the following commands from that folder.
 2. Install Python 3.12, Node.js and Git. If you already have Python 3.12 and Node 22 or 24, skip their installation. For a Mac without Homebrew, first follow its official installer instructions. [Homebrew](https://brew.sh/)
