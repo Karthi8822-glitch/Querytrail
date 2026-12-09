@@ -1,0 +1,11 @@
+{
+  "name": "nexus-data-engineering-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test:ui": "npm --prefix frontend test",
+    "start": ".venv/bin/python -m uvicorn backend.main:app --host 127.0.0.1 --port 8765"
+  }
+}
