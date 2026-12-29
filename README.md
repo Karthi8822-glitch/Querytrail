@@ -14,6 +14,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Data_Processing-150458?style=for-the-badge&logo=pandas)
 ![SQL](https://img.shields.io/badge/SQL-Analytics-00758F?style=for-the-badge)
+![Vercel](https://img.shields.io/badge/Vercel-Hosting-000000?style=for-the-badge&logo=vercel)
 
 ---
 
@@ -27,7 +28,13 @@ A full-stack data engineering workspace combining ETL pipelines, SQL analytics, 
 ![Architecture](https://img.shields.io/badge/Architecture-Full_Stack-6366F1?style=flat-square)
 ![Pipeline](https://img.shields.io/badge/Pipeline-ETL-success?style=flat-square)
 ![API](https://img.shields.io/badge/API-REST-orange?style=flat-square)
-![Database](https://img.shields.io/badge/Database-Local-blue?style=flat-square)
+![Database](https://img.shields.io/badge/Database-SQLite-blue?style=flat-square)
+
+<br/>
+
+[![Live Website](https://img.shields.io/badge/EXPLORE_LIVE_WEBSITE-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://querytrail-dashboard.vercel.app/)
+
+[![GitHub Repository](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Karthi8822-glitch/Querytrail)
 
 </div>
 
@@ -41,7 +48,7 @@ The application provides an end-to-end data engineering workflow, beginning with
 
 QueryTrail bridges the gap between theoretical data engineering concepts and practical implementation.
 
-The platform enables users to explore real-world data processing workflows without requiring external API keys, paid subscriptions or cloud database services.
+The local application enables users to explore real-world data processing workflows without requiring external API keys, paid subscriptions or cloud database services.
 
 ---
 
@@ -84,6 +91,41 @@ The platform enables users to explore real-world data processing workflows witho
 | REST API | FastAPI-powered backend communication |
 | Responsive Design | Desktop and mobile-friendly interface |
 | Theme Settings | Personalized appearance preferences |
+
+---
+
+## 🌐 Live Application
+
+<div align="center">
+
+### Experience QueryTrail
+
+Explore the QueryTrail data engineering and analytics dashboard.
+
+<br/>
+
+[![Launch QueryTrail](https://img.shields.io/badge/Launch_QueryTrail-0284C7?style=for-the-badge&logo=vercel&logoColor=white)](https://querytrail-dashboard.vercel.app/)
+
+**https://querytrail-dashboard.vercel.app/**
+
+<br/>
+
+![Vercel](https://img.shields.io/badge/Hosted_on-Vercel-000000?style=for-the-badge&logo=vercel)
+
+</div>
+
+### Project Modules
+
+- Interactive analytics dashboard
+- Data engineering workspace
+- CSV data ingestion
+- ETL pipeline visualization
+- SQL learning workspace
+- Business intelligence metrics
+- Data quality monitoring
+- Pipeline history
+
+The local installation provides the Python backend and persistent SQLite database. Feature availability in the hosted version may differ.
 
 ---
 
@@ -140,13 +182,15 @@ SQLite • SQL • Relational Database Management
 ![SQL](https://img.shields.io/badge/SQL-Query_Processing-00758F?style=for-the-badge)
 ![Database](https://img.shields.io/badge/Database-Engineering-4169E1?style=for-the-badge)
 
-### Testing & Development Tools
+### Cloud & Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,npm,nodejs,vscode&perline=8" alt="Development Tools"/>
+<img src="https://skillicons.dev/icons?i=vercel,git,github,npm,nodejs,vscode&perline=8" alt="Development Tools"/>
 
 <br/>
 
-Git • GitHub • npm • Node.js
+Vercel • Git • GitHub • npm • Node.js
+
+### Testing Frameworks
 
 ![Pytest](https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=for-the-badge&logo=pytest)
 ![Playwright](https://img.shields.io/badge/Playwright-Browser_Testing-2EAD33?style=for-the-badge&logo=playwright)
@@ -617,7 +661,7 @@ Loaded Records + Duplicate Records + Rejected Records
 
 ---
 
-## 🎨 User Interface
+## 🎨 User Interface & Design
 
 QueryTrail follows a modern data analytics dashboard design.
 
@@ -642,6 +686,30 @@ QueryTrail follows a modern data analytics dashboard design.
 ![Slate](https://img.shields.io/badge/Slate-0F172A-0F172A?style=for-the-badge)
 
 </div>
+
+---
+
+## 📸 Website Preview
+
+<div align="center">
+
+### Explore the Interactive Dashboard
+
+[![Open Dashboard](https://img.shields.io/badge/VIEW_INTERACTIVE_DASHBOARD-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://querytrail-dashboard.vercel.app/)
+
+</div>
+
+The project includes the following interfaces:
+
+- Business analytics overview.
+- CSV upload workspace.
+- Raw data explorer.
+- ETL pipeline execution.
+- Processed data tables.
+- Interactive SQL editor.
+- Sales analytics.
+- Pipeline history.
+- Application settings.
 
 ---
 
@@ -725,7 +793,13 @@ Activate the environment on macOS or Linux:
 source .venv/bin/activate
 ```
 
-For Windows PowerShell:
+For Windows, create the environment using:
+
+```powershell
+py -3.12 -m venv .venv
+```
+
+Activate it using PowerShell:
 
 ```powershell
 .venv\Scripts\Activate.ps1
@@ -868,6 +942,8 @@ Expected output:
 |---|---:|---:|---:|
 | LEARN-001 | 2 | 25 | 50 |
 
+With the original sample dataset and this new import, the default 30-day revenue becomes ₹41,249.
+
 ---
 
 ## 🧪 Automated Testing
@@ -953,8 +1029,8 @@ QueryTrail incorporates safeguards for local data processing and SQL execution.
 ### Privacy
 
 - Local database storage.
-- No external API keys required.
-- No cloud database account required.
+- No external API keys required for local use.
+- No cloud database account required for local use.
 - No paid subscription required.
 - Local processing of uploaded datasets.
 
@@ -994,7 +1070,9 @@ The application is designed to adapt to different screen sizes through responsiv
 
 ## ☁️ Deployment Architecture
 
-The current application uses a local-first architecture.
+QueryTrail includes a local-first full-stack architecture and a hosted dashboard link.
+
+### Local Application Architecture
 
 ```mermaid
 flowchart TD
@@ -1007,7 +1085,18 @@ flowchart TD
     C --> B
 ```
 
-### Current Deployment Configuration
+### Hosted Dashboard
+
+<div align="center">
+
+![Vercel](https://img.shields.io/badge/Vercel-Cloud_Hosting-000000?style=for-the-badge&logo=vercel)
+![GitHub](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github)
+
+[![Live Deployment](https://img.shields.io/badge/OPEN_LIVE_APPLICATION-0284C7?style=for-the-badge&logo=vercel&logoColor=white)](https://querytrail-dashboard.vercel.app/)
+
+</div>
+
+### Application Configuration
 
 | Component | Technology |
 |---|---|
@@ -1017,9 +1106,20 @@ flowchart TD
 | Database | SQLite |
 | Data Processing | Pandas |
 | Communication | REST API |
-| Default Port | 8765 |
+| Visualization | Recharts |
+| Local Port | 8765 |
+| Source Control | GitHub |
+| Hosted Dashboard | Vercel |
 
-Cloud deployment would require a compatible Python hosting environment and persistent database storage.
+### Production URL
+
+https://querytrail-dashboard.vercel.app/
+
+### Local Application URL
+
+http://127.0.0.1:8765
+
+A complete cloud deployment of the Python backend requires compatible hosting and persistent database storage. The hosted dashboard may differ from the local full-stack application.
 
 ---
 
@@ -1031,13 +1131,14 @@ Cloud deployment would require a compatible Python hosting environment and persi
 - SQL learning and analytics workspace.
 - Relational database architecture.
 - Interactive business intelligence dashboard.
-- Real-world e-commerce dataset processing.
+- E-commerce sample dataset processing.
 - Data quality monitoring.
 - Pipeline execution history.
 - Python and React integration.
 - REST API development.
 - Automated backend and browser testing.
 - Local-first data processing architecture.
+- Hosted dashboard interface.
 
 ---
 
@@ -1094,6 +1195,15 @@ Cloud deployment would require a compatible Python hosting environment and persi
 - Category performance.
 - Historical trend analysis.
 
+### Cloud & DevOps
+
+- Git and GitHub.
+- Version control.
+- Frontend production builds.
+- Cloud hosting.
+- Application deployment.
+- Automated testing.
+
 ---
 
 ## 🚧 Future Enhancements
@@ -1118,7 +1228,7 @@ Cloud deployment would require a compatible Python hosting environment and persi
 - [ ] User authentication
 - [ ] Role-based access control
 - [ ] Docker containerization
-- [ ] Cloud deployment
+- [ ] Persistent cloud backend deployment
 - [ ] CI/CD automation
 - [ ] Advanced data lineage visualization
 
@@ -1180,6 +1290,7 @@ git push origin feature/new-feature
 - Recharts
 - Pytest
 - Playwright
+- Vercel
 - Open-source developer community
 
 ---
@@ -1221,6 +1332,8 @@ If you find QueryTrail useful:
 
 [![GitHub Forks](https://img.shields.io/github/forks/Karthi8822-glitch/Querytrail?style=for-the-badge&logo=github&color=6366F1)](https://github.com/Karthi8822-glitch/Querytrail/forks)
 
+[![GitHub Issues](https://img.shields.io/github/issues/Karthi8822-glitch/Querytrail?style=for-the-badge&logo=github&color=10B981)](https://github.com/Karthi8822-glitch/Querytrail/issues)
+
 </div>
 
 ---
@@ -1240,6 +1353,12 @@ If you find QueryTrail useful:
 <br/>
 
 <img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,react,vite,tailwind,git,github&perline=8" alt="QueryTrail Technologies"/>
+
+<br/>
+
+[![Visit Website](https://img.shields.io/badge/VISIT_LIVE_WEBSITE-0284C7?style=for-the-badge&logo=vercel&logoColor=white)](https://querytrail-dashboard.vercel.app/)
+
+[![GitHub](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Karthi8822-glitch/Querytrail)
 
 <br/>
 
